@@ -1,0 +1,467 @@
+{
+  "id": "root",
+  "type": "column",
+  "children": [
+    {
+      "id": "tabs",
+      "type": "block",
+      "content": {
+        "mod": "bladerunner2050-header"
+      },
+      "size": {
+        "px": 84
+      },
+      "background": "#020a0c",
+      "border": {
+        "width": 1,
+        "color": "#0d3940"
+      },
+      "radius": 2,
+      "padding": [
+        8,
+        18
+      ],
+      "window_drag": true
+    },
+    {
+      "id": "middle",
+      "type": "row",
+      "children": [
+        {
+          "id": "sidebar",
+          "type": "column",
+          "size": {
+            "px": 290
+          },
+          "min": 200,
+          "max": 480,
+          "gap": 10,
+          "resizable": true,
+          "divider": {
+            "width": 1,
+            "color": "#00000000",
+            "hover": "accent"
+          },
+          "children": [
+            {
+              "id": "spaces",
+              "type": "block",
+              "content": {
+                "mod": "bladerunner2050-spaces"
+              },
+              "size": {
+                "weight": 1.15
+              },
+              "min": 160,
+              "padding": [
+                12,
+                0
+              ],
+              "background": "#031115",
+              "border": {
+                "width": 1,
+                "color": "#0f3a42"
+              },
+              "radius": 2
+            },
+            {
+              "id": "agents-docked",
+              "type": "block",
+              "content": {
+                "mod": "bladerunner2050-agents"
+              },
+              "size": {
+                "weight": 1
+              },
+              "min": 140,
+              "hidden": true,
+              "background": "#030f12",
+              "border": {
+                "width": 1,
+                "color": "#0f3a42"
+              },
+              "radius": 2
+            }
+          ]
+        },
+        {
+          "id": "work-body",
+          "type": "row",
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "header": {
+                    "content": {
+                      "mod": "bladerunner2050-pane"
+                    },
+                    "reveal": "always",
+                    "height": 30,
+                    "position": "top"
+                  },
+                  "background": "background",
+                  "border": {
+                    "width": 1,
+                    "color": "#0c2e34"
+                  },
+                  "focus": {
+                    "width": 1,
+                    "color": "#5fe3ea"
+                  },
+                  "radius": 2,
+                  "gap": 10,
+                  "lone": true,
+                  "veil": 0.3
+                }
+              }
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "children": [
+                {
+                  "id": "panel-body",
+                  "type": "stack",
+                  "children": [
+                    {
+                      "id": "files",
+                      "type": "block",
+                      "content": {
+                        "mod": "files"
+                      }
+                    },
+                    {
+                      "id": "changes",
+                      "type": "block",
+                      "content": {
+                        "mod": "changes"
+                      }
+                    },
+                    {
+                      "id": "markdown",
+                      "type": "block",
+                      "content": {
+                        "mod": "md-review"
+                      }
+                    },
+                    {
+                      "id": "markdown-local",
+                      "type": "block",
+                      "hidden": true,
+                      "content": {
+                        "mod": "markdown-panel"
+                      }
+                    }
+                  ],
+                  "active": "files"
+                }
+              ],
+              "size": {
+                "px": 368
+              },
+              "min": 280,
+              "hidden": true,
+              "background": "#041318",
+              "border": {
+                "width": 1,
+                "color": "#0f3a42"
+              },
+              "radius": 2,
+              "padding": 6
+            },
+            {
+              "id": "skillsgate-panel",
+              "type": "column",
+              "children": [
+                {
+                  "id": "skillsgate",
+                  "type": "block",
+                  "content": {
+                    "mod": "skillsgate"
+                  }
+                }
+              ],
+              "size": {
+                "px": 400
+              },
+              "min": 380,
+              "max": 720,
+              "hidden": true
+            }
+          ],
+          "size": {
+            "weight": 1
+          },
+          "gap": 10,
+          "floating": [
+            {
+              "id": "alert",
+              "content": {
+                "mod": "bladerunner2050-alert"
+              },
+              "edge": "top",
+              "align": "center"
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "type": "column",
+          "children": [
+            {
+              "id": "agents",
+              "type": "block",
+              "content": {
+                "mod": "bladerunner2050-agents"
+              },
+              "size": {
+                "weight": 1
+              },
+              "min": 140
+            }
+          ],
+          "size": {
+            "px": 310
+          },
+          "min": 220,
+          "max": 520,
+          "background": "#030f12",
+          "border": {
+            "width": 1,
+            "color": "#0f3a42"
+          },
+          "radius": 2
+        }
+      ],
+      "size": {
+        "weight": 1
+      },
+      "gap": 10,
+      "resizable": false
+    },
+    {
+      "id": "status-row",
+      "type": "row",
+      "children": [
+        {
+          "id": "status",
+          "type": "block",
+          "content": {
+            "mod": "bladerunner2050-status"
+          },
+          "size": {
+            "weight": 1.6
+          },
+          "background": "#031115",
+          "border": {
+            "width": 1,
+            "color": "#0f3a42"
+          },
+          "radius": 2,
+          "padding": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": "usage-limits",
+          "type": "block",
+          "content": {
+            "mod": "usage-limits",
+            "props": {
+              "look": "bladerunner2050",
+              "scale": 1.4,
+              "panelScale": 1.82,
+              "hiddenWindows": [
+                "claude:weekly_scoped:Fable"
+              ]
+            }
+          },
+          "size": {
+            "weight": 1.399999976158142
+          },
+          "min": 130,
+          "background": "#031115",
+          "border": {
+            "width": 1,
+            "color": "#0f3a42"
+          },
+          "radius": 2,
+          "padding": [
+            0,
+            14
+          ],
+          "hidden": true
+        }
+      ],
+      "size": {
+        "px": 58
+      },
+      "gap": 10,
+      "resizable": false
+    }
+  ],
+  "background": {
+    "gradient": [
+      "#07262d",
+      "#010507"
+    ],
+    "angle": 180
+  },
+  "padding": 14,
+  "colors": {
+    "accent": "#5fe3ea",
+    "background": "#031013",
+    "border": "#0f3a42",
+    "canvas": "#031013",
+    "chrome": "#020a0c",
+    "hover": "#082a31",
+    "input": "#165560",
+    "popover": "#041419",
+    "selected": "#0a3038",
+    "surface": "#041419"
+  },
+  "ui_font": "Barlow",
+  "terminal_padding": [
+    14,
+    12
+  ],
+  "gap": 10,
+  "floating": [
+    {
+      "id": "focus-dim",
+      "content": {
+        "mod": "focus-dim"
+      },
+      "edge": "bottom",
+      "align": "end"
+    },
+    {
+      "id": "space-swap",
+      "content": {
+        "mod": "space-swap"
+      },
+      "edge": "bottom",
+      "align": "end"
+    },
+    {
+      "id": "fullscreen",
+      "content": {
+        "mod": "fullscreen"
+      },
+      "edge": "bottom",
+      "align": "start"
+    },
+    {
+      "id": "claude-restart",
+      "content": {
+        "mod": "claude-restart",
+        "props": {
+          "look": "bladerunner2050"
+        }
+      },
+      "edge": "top",
+      "align": "center"
+    }
+  ],
+  "titlebar": "none",
+  "traffic_lights": [
+    -100,
+    -100
+  ],
+  "preview": "layouts/BladeRunner-2050.svg",
+  "options": {
+    "markdown": {
+      "kind": "choice",
+      "label": "Markdown panel",
+      "description": "Which mod the MD key shows in the side panel. md-review comes with this layout; markdown-panel is the maker's own build, used only if you have it.",
+      "default": "md-review",
+      "choices": [
+        {
+          "value": "md-review",
+          "label": "md-review"
+        },
+        {
+          "value": "markdown-panel",
+          "label": "markdown-panel"
+        }
+      ],
+      "set": {
+        "md-review": {
+          "markdown": {
+            "hidden": false
+          },
+          "markdown-local": {
+            "hidden": true
+          }
+        },
+        "markdown-panel": {
+          "markdown": {
+            "hidden": true
+          },
+          "markdown-local": {
+            "hidden": false
+          }
+        }
+      }
+    },
+    "palette": {
+      "kind": "choice",
+      "label": "Command palette",
+      "description": "What the palette button opens. palette-nav is a copy of Herdr's palette with Ctrl+N / Ctrl+P, used only if you have it.",
+      "default": "herdr",
+      "choices": [
+        {
+          "value": "herdr",
+          "label": "Herdr's palette"
+        },
+        {
+          "value": "palette-nav",
+          "label": "palette-nav"
+        }
+      ]
+    },
+    "usage_limits": {
+      "kind": "switch",
+      "label": "Usage limits",
+      "description": "The agents' usage limits in the status bar (usage-limits mod).",
+      "default": true,
+      "set": {
+        "on": {
+          "usage-limits": {
+            "hidden": false
+          }
+        },
+        "off": {
+          "usage-limits": {
+            "hidden": true
+          }
+        }
+      }
+    },
+    "skillsgate": {
+      "kind": "switch",
+      "label": "Skills key",
+      "description": "The SKILLS key and its side panel (skillsgate mod).",
+      "default": true
+    },
+    "timeline": {
+      "kind": "switch",
+      "label": "Timeline key",
+      "description": "The TIMELINE key: your prompts beside the agent (over9k-prompts and timeline-toggle mods).",
+      "default": true
+    },
+    "claude_restart": {
+      "kind": "switch",
+      "label": "Claude restart",
+      "description": "A pill that offers to restart Claude Code sessions after Claude Code updates itself, and to bring them back after a reboot (claude-restart mod). It restarts nothing until you click it.",
+      "default": true
+    }
+  },
+  "link_handlers": [
+    "link-router"
+  ]
+}
