@@ -8,12 +8,12 @@ A [Herdr](https://herdr.dev) layout styled as a spinner's console, after the tea
 
 Ask your Herdr agent to add it (it follows Herdr's own steps for shared layouts):
 
-> add the layout herdr.dev/layouts/&lt;owner&gt;/herdr-bladerunner-2050
+> add the layout herdr.dev/layouts/derekwyatt/herdr-bladerunner-2050
 
 Or run the installer from a clone:
 
 ```sh
-git clone https://github.com/<owner>/herdr-bladerunner-2050
+git clone https://github.com/derekwyatt/herdr-bladerunner-2050
 herdr-bladerunner-2050/tools/install.sh            # Windows + WSL: --home /mnt/c/Users/<you>/.config/herdr-app
 herdr-app do layout.switch '{"name":"BladeRunner-2050"}'
 ```
@@ -36,11 +36,12 @@ Optional parts, switched in **Settings > Look** while the layout is shown:
 | Usage limits | the agents' usage limits in the status bar |
 | Skills key | the SKILLS key and its panel |
 | Timeline key | the TIMELINE key: your prompts beside the agent |
+| Questions key | the QUESTIONS key and its window: the questions Claude Code asked in passing, kept until answered (needs its Claude Code hook: press Set up in the window) |
 | Claude restart | a pill offering to restart Claude Code sessions after an update (nothing restarts until you click it) |
 
 You can delete the usage-limits, skillsgate, over9k-prompts, timeline-toggle or link-router
-mods if you don't want them; switch their keys off too. Keep `claude-restart`: the layout
-floats it, so switch it off instead.
+mods if you don't want them; switch their keys off too. Keep `claude-restart` and `questions`: the layout
+floats them, so switch them off instead.
 
 ## Using your own version of a mod
 

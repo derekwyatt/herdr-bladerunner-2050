@@ -15,5 +15,5 @@ This package carries these mods and fonts from other people, each under its own 
 Versions taken on 2026-12-10: herdr-md-review `1609a35`, herdr-over9k `2fde4a4`,
 herdr-usage-limits `862bff4`, skillsgate `7c0ff92`.
 
-Everything else (`bladerunner2050-agents`, `bladerunner2050-alert`, `bladerunner2050-boot`, `bladerunner2050-header`, `bladerunner2050-pane`, `bladerunner2050-spaces`, `bladerunner2050-status`, `claude-restart`, `focus-dim`, `fullscreen`, `link-router`, `space-swap`, `timeline-toggle`, the layout)
+Everything else (`bladerunner2050-agents`, `bladerunner2050-alert`, `bladerunner2050-boot`, `bladerunner2050-header`, `bladerunner2050-pane`, `bladerunner2050-spaces`, `bladerunner2050-status`, `claude-restart`, `focus-dim`, `questions`, `fullscreen`, `link-router`, `space-swap`, `timeline-toggle`, the layout)
 is this package's own, under the MIT licence in [LICENSE](LICENSE).

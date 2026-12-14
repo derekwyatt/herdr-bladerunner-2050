@@ -47,7 +47,7 @@ grid-high `#17616b`, dim `#3f9aa4`, cyan `#5fe3ea`, ice `#d2fcff`, caution yello
   live columns, then big two-digit readouts over circled marks: CHANNELS, UNITS, ENGAGED, CAUTION, MACHINES;
   at the right the palette key (its real binding, for example `Ctrl+Shift+P`), a △ and the clock (22 px) over the
   date as `dd.mm.2050` (the year is always 2050). Beside it, usage limits (`usage-limits`, weight 1.4, min 130),
-  with `scale` 1.4, `panelScale` 1.82 and the `claude:weekly_scoped:Fable` window hidden.
+  with `scale` 1.4 and `panelScale` 1.82.
 - **Wake-up** (`bladerunner2050-boot`, full window, 6.4 s, first time this layout shows in an app run): POWER
   (0 to 1.6 s: a grid, HERDR fading up, "SPINNER CONSOLE · MODEL 2050"), DIAGNOSTIC (to 4.4 s: four panels of
   step graphs and rolling numerals, a blinking red block and △), NOMINAL (to 6.4 s: CHANNELS, UNITS, TELEMETRY LINK
@@ -127,6 +127,14 @@ grid-high `#17616b`, dim `#3f9aa4`, cyan `#5fe3ea`, ice `#d2fcff`, caution yello
 - Barlow (the layout's `ui_font` and the mods' HEAD font) is a free DIN-style face standing in for Windows'
   Bahnschrift. It and Share Tech Mono load from `mods/bladerunner2050-header/fonts`, so keep that mod even if
   you replace the header: without it names fall back to Herdr's UI font.
+- Questions (the `questions` mod, its own project: herdr-questions): the QUESTIONS key after the Timeline key
+  toggles its window (`mod.open {name: "questions"}`, also Ctrl+Shift+Q), lights while shared
+  `questions.shown` is true and shows the count from shared `questions.open`. A root float `questions`
+  with `props.host` draws nothing and keeps that count current while the window is closed. The window
+  takes this layout's look from the mod's own `LOOKS` table. The `questions` option (a switch) hides the
+  key and stops the host; the float names the mod, so switch it off, never remove it. It runs `sh` and
+  `python3`. Nothing is captured until the person presses Set up in the window, which adds a Stop hook
+  to Claude Code's `settings.json`; its auto-answer switch, off at first, makes one Haiku call per turn.
 - A hidden block may name a mod that is missing; a floating one may not (it shows an error box). So
   `claude-restart` is never removed: switch it off with the `claude_restart` option. That is also why the two
   Markdown blocks are swapped by an option's `set`, and why `usage-limits` starts hidden.
